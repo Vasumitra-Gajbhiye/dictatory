@@ -1,0 +1,95 @@
+/* 1230px */
+@media (max-width: 76.875em) {
+  .error-block {
+    top: 2%;
+    right: 50%;
+    transform: translateX(50%);
+  }
+}
+/* 864px */
+@media (max-width: 54em) {
+  html {
+    font-size: 56.25%;
+  }
+  .query {
+    width: 60rem;
+  }
+  .search-icon {
+    top: 12.5%;
+  }
+}
+
+/* 689px */
+@media (max-width: 43.0625em) {
+  html {
+    font-size: 50%;
+  }
+  .query {
+    width: 55rem;
+  }
+}
+
+/* 572px */
+@media (max-width: 35.75em) {
+  html {
+    font-size: 43.75%;
+  }
+  header h1 {
+    font-size: 4.5rem;
+  }
+  .query {
+    width: 50rem;
+  }
+}
+
+/* 465px */
+
+@media (max-width: 29.125em) {
+  header h1 {
+    font-size: 3.8rem;
+  }
+  .query {
+    width: 45rem;
+  }
+}
+
+/* 431px */
+@media (max-width: 26.9375em) {
+  .query {
+    width: 40rem;
+  }
+}
+
+/* 407px */
+@media (max-width: 25.4375em) {
+  html {
+    font-size: 37.5%;
+  }
+
+  .query {
+    width: 35rem;
+  }
+}
+
+/* 349px */
+@media (max-width: 21.8125em) {
+  html {
+    font-size: 35.5%;
+  }
+
+  header h1 {
+    font-size: 3.3rem;
+  }
+}
+
+/* 299 */
+@media (max-width: 18.6875em) {
+  html {
+    font-size: 33.5%;
+  }
+
+  header h1 {
+    font-size: 3.1rem;
+    margin-bottom: 5rem;
+  }
+}
